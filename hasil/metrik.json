@@ -1,0 +1,136 @@
+{
+  "mahasiswa": {
+    "nim": "251552010017",
+    "nama": "Dinda Nurhaliza Siregar"
+  },
+  "konfigurasi": {
+    "hidden_layers": [
+      8
+    ],
+    "hidden_activation": "sigmoid",
+    "output_activation": "sigmoid",
+    "learning_rate": 0.03,
+    "momentum_beta": 0.7,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "early_stopping_patience": 10,
+    "seed": 42,
+    "imbalance_handling": {
+      "method": "balanced_class_weight",
+      "w_pos": 9.5628,
+      "w_neg": 0.5276
+    }
+  },
+  "gradient_check": {
+    "relative_error": 3.817117994941161e-10,
+    "passed": true
+  },
+  "hasil_dengan_momentum": {
+    "beta": 0.7,
+    "epochs_run": 19,
+    "best_epoch": 9,
+    "best_val_loss": 0.2782,
+    "val_threshold": 0.895,
+    "val_f1": 0.732,
+    "test_confusion_matrix": {
+      "TN": 1398,
+      "FP": 24,
+      "FN": 29,
+      "TP": 49
+    },
+    "test_precision": 0.6712,
+    "test_recall": 0.6282,
+    "test_f1": 0.649,
+    "test_pr_auc": 0.7024
+  },
+  "hasil_tanpa_momentum": {
+    "beta": 0.0,
+    "epochs_run": 49,
+    "best_epoch": 39,
+    "best_val_loss": 0.2782,
+    "val_threshold": 0.92,
+    "val_f1": 0.7297,
+    "test_confusion_matrix": {
+      "TN": 1398,
+      "FP": 24,
+      "FN": 29,
+      "TP": 49
+    },
+    "test_precision": 0.6712,
+    "test_recall": 0.6282,
+    "test_f1": 0.649,
+    "test_pr_auc": 0.7023
+  },
+  "contoh_false_negative": [
+    {
+      "transaction_id": "TX002141",
+      "amount_idr": 432100,
+      "hour": 1,
+      "merchant_category": "online_gaming",
+      "channel": "online",
+      "distance_from_home_km": 2.2,
+      "is_foreign": 0,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 0.821,
+      "new_device": 1,
+      "failed_pin_24h": 0,
+      "pred_prob": 0.6141
+    },
+    {
+      "transaction_id": "TX006809",
+      "amount_idr": 1009400,
+      "hour": 16,
+      "merchant_category": "fuel",
+      "channel": "online",
+      "distance_from_home_km": 522.1,
+      "is_foreign": 1,
+      "txn_count_24h": 1,
+      "amount_to_avg_ratio": 3.213,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "pred_prob": 0.8702
+    },
+    {
+      "transaction_id": "TX000581",
+      "amount_idr": 343000,
+      "hour": 14,
+      "merchant_category": "fuel",
+      "channel": "online",
+      "distance_from_home_km": 5.1,
+      "is_foreign": 0,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 3.03,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "pred_prob": 0.5204
+    },
+    {
+      "transaction_id": "TX006507",
+      "amount_idr": 244200,
+      "hour": 3,
+      "merchant_category": "electronics",
+      "channel": "pos",
+      "distance_from_home_km": 9.1,
+      "is_foreign": 0,
+      "txn_count_24h": 9,
+      "amount_to_avg_ratio": 0.867,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "pred_prob": 0.2954
+    },
+    {
+      "transaction_id": "TX003446",
+      "amount_idr": 1236800,
+      "hour": 17,
+      "merchant_category": "travel",
+      "channel": "pos",
+      "distance_from_home_km": 0.9,
+      "is_foreign": 0,
+      "txn_count_24h": 2,
+      "amount_to_avg_ratio": 4.07,
+      "new_device": 0,
+      "failed_pin_24h": 0,
+      "pred_prob": 0.8662
+    }
+  ]
+}

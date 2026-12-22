@@ -1,0 +1,10 @@
+# Dataset tidak perlu di-commit sesuai ketentuan brief
+transaksi_fraud.csv
+*.csv
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
